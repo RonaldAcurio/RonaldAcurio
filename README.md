@@ -1,16 +1,14 @@
-## Hi there 👋
+# ¡Hola! Soy Ronald Steeven Acurio Diaz 👋
 
-<!--
-**RonaldAcurio/RonaldAcurio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador Full Stack Junior enfocado en la construcción de aplicaciones web, sistemas administrativos y soporte técnico. Me gusta aprender continuamente y resolver problemas prácticos mediante código.
 
-Here are some ideas to get you started:
+### 🚀 Tecnologías y Herramientas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Frontend:** Angular, TypeScript, JavaScript, HTML5, CSS3, TailwindCSS
+- **Backend:** Node.js, Express
+- **Bases de Datos:** SQL Server, MySQL (Sequelize)
+- **Herramientas & Entornos:** Git, GitHub, Electron
+
+### 📁 Proyectos Destacados
+
+- **Sistemas de Escritorio Multiplataforma:** Desarrollo de aplicaciones utilizando Electron y Angular para la automatización de procesos internos, control de estados de cuenta y desgloses financieros dinámicos con bases de datos relacionales en la nube.
