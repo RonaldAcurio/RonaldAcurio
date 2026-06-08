@@ -12,3 +12,6 @@ Desarrollador Full Stack Junior enfocado en la construcción de aplicaciones web
 ### 📁 Proyectos Destacados
 
 - **Sistemas de Escritorio Multiplataforma:** Desarrollo de aplicaciones utilizando Electron y Angular para la automatización de procesos internos, control de estados de cuenta y desgloses financieros dinámicos con bases de datos relacionales en la nube.
+
+### 🚀 ¡Mira mi portafolio web en vivo aquí!  
+[https://portafolio-web-fawn-kappa.vercel.app](https://portafolio-web-fawn-kappa.vercel.app)
